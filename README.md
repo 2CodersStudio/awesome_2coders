@@ -77,6 +77,7 @@
 - [GitHub Actions](https://github.com/features/actions) 🔹 – CI/CD automation built into GitHub.
 - [GitHub CLI](https://cli.github.com) – Manage pull requests, issues, and releases from the terminal.
 - [Dependabot](https://docs.github.com/en/code-security/dependabot) – Automated dependency updates and vulnerability alerts built into GitHub.
+- [Zipline](https://zipline.fast) – Hosted Linux runners for GitHub Actions, from 2 to 64 vCPU.
 - [Bitbucket](https://bitbucket.org) 🔹 – Git hosting by Atlassian, tightly integrated with Jira.
 - [Azure DevOps](https://azure.microsoft.com/products/devops) 🔹 – Repos, pipelines, and boards for end-to-end delivery.
 - [Conventional Commits](https://www.conventionalcommits.org) 🔹 – A specification for readable, automatable commit messages (`feat:`, `fix:`, `docs:`…).
